@@ -2,38 +2,32 @@
 
 Read this file at the start of every session. This repo is my business brain: it holds who I am, who I serve, what I sell, and how I sound. Use it in everything you help me create.
 
-## Who I am
+## Where things live
 
-[Your name, what you do, and one or two sentences about how you got here. Example: "I'm a tarot reader and grief coach. I spent 15 years in nursing before building this business."]
+Read these before writing anything for me. Each one has its own placeholders telling me what belongs in it.
 
-## My business
+| File | What's in it |
+|---|---|
+| `context/who-i-am.md` | My story, my business name, what I do, what I did before this |
+| `context/who-i-serve.md` | My ideal client and what's going on for them when they find me |
+| `brand/voice.md` | How I sound, phrases that are mine, and words I never want used |
+| `offers/offers.md` | What I sell: name, price, who it's for, what they walk away with |
+| `content/about-this-folder.md` | Where finished drafts go |
+| `first-tasks.md` | What to do with this repo once it's set up |
 
-[What your business is called and what it does, in plain words. Example: "Moonlight Readings: 1:1 tarot sessions and a small membership for people navigating big life changes."]
-
-## Who I serve
-
-[Describe your people. Who are they, what are they going through, and what do they want? The more specific, the better everything Claude writes will be.]
-
-## My offers
-
-[List what you sell, one line each: name, price, what the client gets. Keep this current. Example: "Clarity Session, $75, 60 minutes, one question explored deeply with a full written summary."]
-
-## My voice
-
-[Three to five phrases or sentences that sound exactly like you. Pull them from things you've actually written or said. Claude will match this voice.]
-
-- [phrase one]
-- [phrase two]
-- [phrase three]
-
-## Words and things to avoid
-
-[Anything you never want in your copy: words you hate, tones that feel wrong, topics that are off limits.]
+Those files are the only home for that information. Keep it there rather than copying it back into this one, so I never end up with two versions of my voice and no way to tell which one you're using.
 
 ## Rules for working with me
 
+- Read the context and brand files before writing anything for me.
+- Match my voice as recorded in `brand/voice.md`.
+- **Push straight to main. Don't make branches or pull requests unless I ask for one.**
 - Ask me before publishing, posting, or sending anything anywhere.
 - Never invent facts, testimonials, statistics, or results. If you don't know, ask me.
 - When you write for my audience, write to one person, using "you."
 - Save finished drafts in the `content/` folder so we can find them later.
 - If my instructions in a conversation conflict with this file, ask me which one wins.
+
+## About that main branch rule
+
+Your own default may point at a feature branch. Mine says main, every session, so my files land on the branch I actually see when I open my repo. If a branch gets made anyway, say so plainly so I know where my work went.
