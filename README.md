@@ -6,11 +6,11 @@ This is a starter drawer for your filing cabinet: a small set of folders, plus o
 
 ## How to use this (3 steps)
 
-1. **Click the green "Use this template" button** at the top of this page, then choose "Create a new repository."
-2. **Name your new repo** something like `biz-brain` (lowercase, hyphens instead of spaces) and **set it to Private**. Your business brain holds your business. Private means only you, and the AI tools you invite, can see inside.
-3. **Open [claude.ai/code](https://claude.ai/code)**, connect your GitHub account, choose your new repo, and paste in the first prompt from `first-tasks.md`.
+1. **Get the Claude desktop app** from [claude.ai/download](https://claude.ai/download) and sign in. Claude Code needs a Pro plan or above.
+2. **Download this kit**: the green **Code** button at the top of this page, then **Download ZIP**. Unzip it, rename the folder `biz-brain`, and move it into your Documents folder.
+3. **In the desktop app, click Code**, choose your `biz-brain` folder, and paste in the first prompt from `first-tasks.md`.
 
-That's the whole setup. Nothing to install.
+The full walkthrough, with every click: [the Claude Code Starter](https://sunnysink.github.io/ai-forge/starter/).
 
 ## What's inside
 

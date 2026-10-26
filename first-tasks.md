@@ -6,7 +6,7 @@ Copy and paste these into Claude Code, one at a time, in order. Each one builds 
 
 This is the moment Claude becomes yours. Paste:
 
-> Read every file in this repo, starting with CLAUDE.md. Then tell me, in your own words, what you understand about my business, my people, and my voice. After that, ask me the 5 most useful questions that would fill the biggest gaps in what you know. Save my answers into the right files in this repo.
+> Read every file in this folder, starting with CLAUDE.md. Then tell me, in your own words, what you understand about my business, my people, and my voice. After that, ask me the 5 most useful questions that would fill the biggest gaps in what you know. Save my answers into the right files in this folder.
 
 Answer the questions honestly and let Claude file them away. Everything else you ever do together starts smarter because of this task.
 

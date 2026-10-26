@@ -21,7 +21,7 @@ Those files are the only home for that information. Keep it there rather than co
 
 - Read the context and brand files before writing anything for me.
 - Match my voice as recorded in `brand/voice.md`.
-- **Push straight to main. Don't make branches or pull requests unless I ask for one.**
+- **Save your changes straight into this folder.** If it's connected to GitHub, push straight to main, with no branches or pull requests unless I ask for one.
 - Ask me before publishing, posting, or sending anything anywhere.
 - Never invent facts, testimonials, statistics, or results. If you don't know, ask me.
 - When you write for my audience, write to one person, using "you."
@@ -30,4 +30,4 @@ Those files are the only home for that information. Keep it there rather than co
 
 ## About that main branch rule
 
-Your own default may point at a feature branch. Mine says main, every session, so my files land on the branch I actually see when I open my repo. If a branch gets made anyway, say so plainly so I know where my work went.
+This only matters if my folder is connected to GitHub. Your own default may point at a feature branch. Mine says main, every session, so my files land on the branch I actually see when I open my repo. If a branch gets made anyway, say so plainly so I know where my work went.
